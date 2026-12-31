@@ -63,9 +63,12 @@ const known = new Set([...Object.keys(words), ...read('words.json').others]);
 const fresh = Object.keys(items).filter((id) => !known.has(id));
 const cards = Object.keys(items).filter((id) => words[id] && (items[id][0] > 0 || items[id][2] > 0)).sort().map((id) => {
   const [ko, en, roots, sentences] = words[id];
-  // The sentence with the most words already met, and then the shortest
+  // One of the sentences with the most words already met. Which one goes by the
+  // word, so that they don't all say the same thing.
   const score = ([, , uses]) => uses.filter((w) => items[w]).length / (uses.length || 1);
-  const [line, lineEn] = [...sentences].sort((a, b) => score(b) - score(a) || a[0].length - b[0].length)[0] || ['', ''];
+  const best = Math.max(...sentences.map(score));
+  const good = sentences.filter((s) => score(s) === best);
+  const [line, lineEn] = good[[...id].reduce((sum, c) => (sum * 31 + c.codePointAt(0)) % 1009, 7) % good.length] || ['', ''];
   return [ko, en, line, lineEn, Math.max(1, Math.floor(items[id][0] + 1e-6)), roots];
 });
 const used = [...new Set(cards.flatMap(([ko]) => [...ko]))].filter((c) => letters[c]).sort();
