@@ -540,6 +540,7 @@
     "지역": ["지역","region, area, zone",[["지","地","earth"],["역","域","boundary"]],[["이 지역은 조용해요","This area is quiet.",["지역","조용하다"]]]],
     "생수": ["생수","mineral, bottled water",[["생","生","fresh"],["수","水","water"]],[["생수 한 병 주세요","Please give me a bottle of water.",["생수"]]]],
     "화요일": ["화요일","Tuesday",[["화","火","fire"],["요","曜","planet"],["일","日","day"]],[["화요일에 시험이 있어요","There is a test on Tuesday.",["화요일","exist"]]]],
+    "수요일": ["수요일","Wednesday",[["수","水","water"],["요","曜","planet"],["일","日","day"]],[["수요일에 도서관에 가요","I go to the library on Wednesday.",["수요일","library","go"]]]],
     "풍경": ["풍경","scenery, landscape",[["풍","風","wind"],["경","景","scenery"]],[["창밖 풍경이 아름다워요","The scenery outside the window is beautiful.",["풍경","아름답다"]]]],
     "산맥": ["산맥","mountain range",[["산","山","mountain"],["맥","脈","pulse"]],[["저 산맥은 아주 길어요","That mountain range is very long.",["산맥","길다"]]]],
     "금요일": ["금요일","Friday",[["금","金","gold"],["요","曜","planet"],["일","日","day"]],[["금요일 저녁이 제일 좋아요","Friday evening is the best.",["금요일","evening","good"]]]],
