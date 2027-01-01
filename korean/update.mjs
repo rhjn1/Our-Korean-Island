@@ -60,7 +60,8 @@ for (const id of new Set([...Object.keys(timings || old.songs), ...Object.keys(p
 const { words } = read('words.json');
 const letters = read('letters.json');
 const known = new Set([...Object.keys(words), ...read('words.json').others]);
-const fresh = Object.keys(items).filter((id) => !known.has(id));
+// s:… is a word that only a song has. It's rated, but has no card on the widget.
+const fresh = Object.keys(items).filter((id) => !known.has(id) && !id.startsWith('s:'));
 const cards = Object.keys(items).filter((id) => words[id] && (items[id][0] > 0 || items[id][2] > 0)).sort().map((id) => {
   const [ko, en, roots, sentences] = words[id];
   // One of the sentences with the most words already met. Which one goes by the
