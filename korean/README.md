@@ -11,5 +11,7 @@ home screen widget shows. Saved once a day, when something has changed.
   Serif KR (Copyright 2012 Google Inc., SIL Open Font License 1.1).
 - `update.mjs` makes the first two from the app's saved ratings, and
   `words.mjs` makes `words.json` from the app's own files.
+- `island.mjs` turns words practiced in Our Korean Island into the app's words,
+  so that they count there too. What it makes isn't kept here.
 
 This is public: no names, no lyrics, no recordings, no times of day.
